@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+@layer base {
+  :root {
+    --canvas: 248 244 237;
+    --ink: 26 22 18;
+    --accent: 176 122 77;
+  }
+
+  .dark {
+    --canvas: 12 16 19;
+    --ink: 236 232 226;
+    --accent: 120 198 178;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: rgb(var(--canvas));
+  }
+
+  body {
+    @apply antialiased;
+    background-color: rgb(var(--canvas));
+    color: rgb(var(--ink));
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display tracking-tight;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    @apply w-2.5 h-2.5;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: rgb(var(--ink) / 0.05);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: rgb(var(--accent));
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgb(var(--accent) / 0.9);
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: rgb(var(--accent));
+    color: rgb(var(--canvas));
+  }
+}
+
+/* Animation utilities */
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }
+
+  .animate-slide-in {
+    animation: slideIn 0.5s ease-in;
+  }
+}
+
+/* Animations keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

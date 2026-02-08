@@ -1,0 +1,16 @@
+Hayotov Abubakir - CV
+
+Email: hayotovabubakir@gmail.com
+Phone: +998917481820
+LinkedIn: https://www.linkedin.com/in/abubakir-hayotov-858a84366/
+GitHub: https://github.com/HayotovAbubakir
+
+Summary:
+Frontend developer experienced in HTML, CSS, SCSS, Bootstrap, Tailwind, JavaScript, React, TypeScript, Firebase, Supabase, API, MySQL, and MUI.
+
+Experience:
+- Freelance Frontend Developer (2023 - Present)
+- E-commerce Platform (Personal Project)
+
+Skills:
+React, TypeScript, Tailwind CSS, JavaScript, Firebase, Supabase, MUI, API design
